@@ -1,9 +1,9 @@
 {
  "count": 2901,
- "released": 2,
+ "released": 3,
  "total": 10,
  "goal": 3500,
- "next_at": 2900,
+ "next_at": 3000,
  "chapters": [
   {
    "slug": "wondrous-map-ch01",
@@ -18,7 +18,13 @@
    "description": "עני עייף ורעב עומד בשער הארמון, והשומרים רוצים לגרש אותו. המלך מחליט אחרת, והאורח נפרד ממנו בברכה שהמלך עוד לא יודע כמה היא שווה.",
    "image": "assets/images/wondrous-map-ch02.jpeg",
    "audio": "assets/audio/wondrous-map-ch02-sfx5.mp3"
+  },
+  {
+   "slug": "wondrous-map-ch03",
+   "title": "פרק 3: פרדינן",
+   "description": "שמחה גדולה בארמון: למלך נולד בן, ושמו פרדינן. ילד סקרן ותמים שמשחק בקוביות על מדרגות כיסא המלכות ושואל שאלות על הכול.",
+   "image": "assets/images/wondrous-map-ch03.jpeg",
+   "audio": "assets/audio/wondrous-map-ch03-sfx4.mp3"
   }
- ],
- "left_text": "פרק 3 כבר הושג, והוא ייפתח כאן מחר."
+ ]
 }
