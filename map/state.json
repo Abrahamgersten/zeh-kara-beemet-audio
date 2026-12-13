@@ -1,9 +1,9 @@
 {
  "count": 2938,
- "released": 4,
+ "released": 3,
  "total": 10,
  "goal": 3500,
- "next_at": 3100,
+ "next_at": 3000,
  "chapters": [
   {
    "slug": "wondrous-map-ch01",
@@ -25,13 +25,6 @@
    "description": "שמחה גדולה בארמון: למלך נולד בן, ושמו פרדינן. ילד סקרן ותמים שמשחק בקוביות על מדרגות כיסא המלכות ושואל שאלות על הכול.",
    "image": "assets/images/wondrous-map-ch03.jpeg",
    "audio": "assets/audio/wondrous-map-ch03-sfx4.mp3"
-  },
-  {
-   "slug": "wondrous-map-ch04",
-   "title": "פרק 4: ממלכה בלי תמונה ברורה",
-   "description": "המלך יודע כמה זהב יש באוצר וכמה חיילים יש בצבא, אבל הוא לא יודע איך הממלכה שלו באמת נראית. ואיך מגינים על ממלכה כשלא יודעים איפה הנהר הצפוני?",
-   "image": "assets/images/wondrous-map-ch04.jpeg",
-   "audio": "assets/audio/wondrous-map-ch04-sfx5.mp3"
   }
  ]
 }
