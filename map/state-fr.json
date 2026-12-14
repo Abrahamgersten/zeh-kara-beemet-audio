@@ -1,0 +1,16 @@
+{
+  "count": 2,
+  "released": 1,
+  "total": 10,
+  "goal": 1000,
+  "next_at": 100,
+  "chapters": [
+    {
+      "slug": "wondrous-map-ch01",
+      "title": "Chapitre 1 : Le roi qui avait tout, sauf une chose",
+      "description": "Le roi au grand cœur a un palais, des jardins et des trésors, et il ne lui manque qu'une seule chose. Les médecins venus l'aider apportent des conseils très étranges, et rien ne marche.",
+      "image": "https://abrahamgersten.github.io/zeh-kara-beemet/assets/images/wondrous-map-ch01.jpeg",
+      "audio": "https://abrahamgersten.github.io/zeh-kara-beemet-audio-en/fr/wondrous-map-ch01-sfx1.mp3"
+    }
+  ]
+}
