@@ -1,5 +1,5 @@
 {
- "count": 2997,
+ "count": 3001,
  "released": 3,
  "total": 10,
  "goal": 3500,
@@ -26,5 +26,6 @@
    "image": "assets/images/wondrous-map-ch03.jpeg",
    "audio": "assets/audio/wondrous-map-ch03-sfx4.mp3"
   }
- ]
+ ],
+ "left_text": "פרק 4 כבר הושג, והוא ייפתח כאן מחר."
 }
