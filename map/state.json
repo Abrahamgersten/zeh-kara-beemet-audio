@@ -1,9 +1,9 @@
 {
- "count": 3095,
- "released": 4,
+ "count": 3100,
+ "released": 5,
  "total": 10,
  "goal": 3500,
- "next_at": 3100,
+ "next_at": 3200,
  "chapters": [
   {
    "slug": "wondrous-map-ch01",
@@ -32,6 +32,13 @@
    "description": "המלך יודע כמה זהב יש באוצר וכמה חיילים יש בצבא, אבל הוא לא יודע איך הממלכה שלו באמת נראית. ואיך מגינים על ממלכה כשלא יודעים איפה הנהר הצפוני?",
    "image": "assets/images/wondrous-map-ch04.jpeg",
    "audio": "assets/audio/wondrous-map-ch04-sfx5.mp3"
+  },
+  {
+   "slug": "wondrous-map-ch05",
+   "title": "פרק 5: הרעיון המבריק",
+   "description": "היועץ הזקן, שכמעט אף פעם לא מדבר, קם ומציע רעיון אחד: מפה. שמונה שנים של מדידות בהרים ובנהרות, עד שהמפה הגדולה נתלית מאחורי כס המלכות.",
+   "image": "assets/images/wondrous-map-ch05.jpeg",
+   "audio": "assets/audio/wondrous-map-ch05-sfx6.mp3"
   }
  ]
 }
