@@ -10,35 +10,35 @@
    "title": "פרק 1: המלך שהיה לו הכול (חוץ מדבר אחד)",
    "description": "למלך טוב הלב יש ארמון, גנים ואוצרות, ורק דבר אחד חסר לו. הרופאים שמגיעים לעזור מביאים איתם עצות מוזרות מאוד, ושום דבר לא עובד.",
    "image": "assets/images/wondrous-map-ch01.jpeg",
-   "audio": "assets/audio/wondrous-map-ch01-sfx4.mp3"
+   "audio": "assets/audio/wondrous-map-ch01-sfx5.mp3"
   },
   {
    "slug": "wondrous-map-ch02",
    "title": "פרק 2: האורח שלא היה אמור להיכנס",
    "description": "עני עייף ורעב עומד בשער הארמון, והשומרים רוצים לגרש אותו. המלך מחליט אחרת, והאורח נפרד ממנו בברכה שהמלך עוד לא יודע כמה היא שווה.",
    "image": "assets/images/wondrous-map-ch02.jpeg",
-   "audio": "assets/audio/wondrous-map-ch02-sfx5.mp3"
+   "audio": "assets/audio/wondrous-map-ch02-sfx6.mp3"
   },
   {
    "slug": "wondrous-map-ch03",
    "title": "פרק 3: פרדינן",
    "description": "שמחה גדולה בארמון: למלך נולד בן, ושמו פרדינן. ילד סקרן ותמים שמשחק בקוביות על מדרגות כיסא המלכות ושואל שאלות על הכול.",
    "image": "assets/images/wondrous-map-ch03.jpeg",
-   "audio": "assets/audio/wondrous-map-ch03-sfx4.mp3"
+   "audio": "assets/audio/wondrous-map-ch03-sfx5.mp3"
   },
   {
    "slug": "wondrous-map-ch04",
    "title": "פרק 4: ממלכה בלי תמונה ברורה",
    "description": "המלך יודע כמה זהב יש באוצר וכמה חיילים יש בצבא, אבל הוא לא יודע איך הממלכה שלו באמת נראית. ואיך מגינים על ממלכה כשלא יודעים איפה הנהר הצפוני?",
    "image": "assets/images/wondrous-map-ch04.jpeg",
-   "audio": "assets/audio/wondrous-map-ch04-sfx5.mp3"
+   "audio": "assets/audio/wondrous-map-ch04-sfx6.mp3"
   },
   {
    "slug": "wondrous-map-ch05",
    "title": "פרק 5: הרעיון המבריק",
    "description": "היועץ הזקן, שכמעט אף פעם לא מדבר, קם ומציע רעיון אחד: מפה. שמונה שנים של מדידות בהרים ובנהרות, עד שהמפה הגדולה נתלית מאחורי כס המלכות.",
    "image": "assets/images/wondrous-map-ch05.jpeg",
-   "audio": "assets/audio/wondrous-map-ch05-sfx6.mp3"
+   "audio": "assets/audio/wondrous-map-ch05-sfx7.mp3"
   }
  ]
 }
