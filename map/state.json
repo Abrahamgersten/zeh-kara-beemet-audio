@@ -1,9 +1,9 @@
 {
- "count": 3199,
- "released": 5,
+ "count": 3201,
+ "released": 6,
  "total": 10,
  "goal": 3500,
- "next_at": 3200,
+ "next_at": 3300,
  "chapters": [
   {
    "slug": "wondrous-map-ch01",
@@ -44,6 +44,14 @@
    "image": "assets/images/wondrous-map-ch05.jpeg",
    "audio": "assets/audio/wondrous-map-ch05-sfx8.mp3",
    "seconds": 301
+  },
+  {
+   "slug": "wondrous-map-ch06",
+   "title": "פרק 6: משחק קטן, בעיה גדולה",
+   "description": "שליח פורץ לאולם, המלך והשרים ממהרים לחדר המלחמה, ופרדינן נשאר לבד עם הצבעים שלו. הוא מחפש דף לצייר עליו, ואז מרים את הראש.",
+   "image": "assets/images/wondrous-map-ch06.jpeg",
+   "audio": "assets/audio/wondrous-map-ch06-sfx7.mp3",
+   "seconds": 187
   }
  ]
 }
